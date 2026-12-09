@@ -4,7 +4,7 @@
 <h1>Pokemon Service</h1>
 
 <div>
-  <img src="assets/pokemon-service-img.jpeg" alt="pokemon-service" height="200" style="border-radius: 16px">
+  <img src="assets/pokemon-service-img.jpeg" alt="pokemon-service" height="200" style="border-radius: 16px;">
 </div>
 <br/><br/>
 <p align="justify" > 
@@ -15,7 +15,7 @@
 <br/>
 
 <div align="center">
-  <img src="assets/app-template.png" alt="Aplicação" width=355 style="border-radius: 26px">
+  <img src="assets/app-template.png" alt="Aplicação" width=355 style="border-radius: 26px;">
 </div>
 
 <br/>
