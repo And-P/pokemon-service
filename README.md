@@ -40,7 +40,7 @@
   </table>
 
 
-#### Tecnologias
+#### Tecnologias:
 - TypeScript [4.7.2]
 - Angular [14.1.2]
 - RxJS [7.5.0]
@@ -49,7 +49,7 @@
 - Karma / Jasmine (testes)
 
 
-#### Como usar
+#### Como usar:
 
 ```bash
 # Instala e seleciona a versão do Node usada no projeto
