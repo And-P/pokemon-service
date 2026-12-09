@@ -3,11 +3,14 @@
 <div class="card">
 
   <label for="inputtext">Get Porkemon</label>
-  <input type="text" name="inputtext" (input)="getPokemon($any($event.target).value)" >
+  <input type="text" 
+         name="inputtext" 
+         placeholder="number or name of the pokemon"
+         (input)="getPokemon($any($event.target).value)" >
 
   <div class="card__title">
     <!-- <h3> {{ pokemon.name | transformador: 'poke':'00'  }} </h3> -->
-    <h2> {{ pokemon.name | uppercase }} </h2>
+    <h2> {{ pokemon.name | lowercase }} </h2>
   </div>
 
   <div class="card__body">

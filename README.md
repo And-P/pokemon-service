@@ -1,31 +1,72 @@
-# Pokemon Service
+<br/>
+<br/>
+<div align="center">
+<h1>Pokemon Service</h1>
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.1.2.
+<div>
+  <img src="assets/pokemon-service-img.jpeg" alt="pokemon-service" height="200">
+</div>
+<br/><br/>
+<p align="justify" > 
+- 'Pokemon Service' é uma aplicação Angular que consome a 'PokéAPI' para buscar dados de Pokémon pelo nome ou pelo id. Usa `HttpClient` para fazer requisição ao servidor que retorna um JSON com nome, tipo de poder e imagem do Pokemon. A URL definida em `environment.pokeApi`, retorna um `Observable<PokemonData>`, enquanto o `CardComponent` assina esse observable e exibe os dados em um Card. O usuário digita nome ou um número na campo de busca para carregar o Pokémon em tempo real — demonstrando, na prática, o uso de serviços, injeção de dependências, consumo de API Rest e data binding.</p>
 
-## Possible issues
+</div>
 
-In the lesson `Trabalhando com módulo HTTP`, if you are using a version of Angular higher than v17, you should follow the tutorial in the [official documentation](https://angular.io/guide/http-setup-server-communication).
+<br/>
 
-## Development server
+<div align="center">
+  <img src="assets/app-template.png" alt="Aplicação" width=355>
+</div>
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+<br/>
 
-## Code scaffolding
+<table>
+    <thead>
+      <tr>
+        <th>Method</th>
+        <th>Endpoint</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>GET</td>
+        <td>/pokemon/{name}</td>
+        <tr>
+        <td>GET</td>
+        <td>/pokemon/{id}</td>
+      </tr>
+      </tr>
+    </tbody>
+  </table>
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
 
-## Build
+#### Tecnologias
+- TypeScript [4.7.2]
+- Angular [14.1.2]
+- RxJS [7.5.0]
+- HTML / CSS
+- PokéAPI (https://pokeapi.co/api/v2/pokemon/)
+- Karma / Jasmine (testes)
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
 
-## Running unit tests
+#### Como usar
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+```bash
+# Instala e seleciona a versão do Node usada no projeto
+nvm install 16.10.0
+nvm use 16.10.0
 
-## Running end-to-end tests
+# Instala as dependências do projeto
+npm install
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+# Instala o Angular CLI na versão do projeto
+npm install -g @angular/cli@14.1.2
 
-## Further help
+# Sobe o servidor de desenvolvimento
+ng serve
+```
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+Acesse em: http://localhost:4200/
+
+
+#### Autor: Me [LinkedIn](https://www.linkedin.com/in/andrp)

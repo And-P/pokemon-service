@@ -1,40 +1,61 @@
 .card{
   border:1px solid black;
   width: 250px;
-  height: 350px;
+  height: 390px;
 
   display: flex;
   flex-direction: column;
 
   background-color: #232323;
   border-radius: 10px;
+
+  
 }
 
  .card > input {
   margin: 5px 10px 0px 10px;
-  color: rgb(88, 16, 143);
+  color: rgb(252, 249, 253);
   border-radius: 5px;
   background-color: #585656;
+  
   text-align: center;
+  font-size: 11px;
  }
 
  .card > label {
   text-align: right;
-  font-size: 10px;
-  font-style: italic;
+  font-size: 18px;
+  font-style: normal;
   color: blueviolet;
 
+  padding-top: 15px;
+  padding-bottom: 5px;
+
   margin: 5px 12px 0px 0px;
+
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
   
  }
 
 .card__title{
   margin-left: auto;
   margin-right: auto;
+
+  
 }
 
 .card__title > h2{
   color: white;
+
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+
+  
 }
 
 .card__body{
@@ -53,7 +74,7 @@
   display: flex;
   flex-direction: row;
     
-  margin-top: 5px;
+  margin-top: 15px;
   margin-bottom: 10px;
     
   justify-content: center;

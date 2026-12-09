@@ -20,11 +20,7 @@ export class PokemonService {
   }
 
   getPokemon(pokemonName:string):Observable<PokemonData>{
-    this.pokeData = this
-                    .http
-                    .get<PokemonData>
-                    (`${this.baseURL}${pokemonName}`)
-
+    this.pokeData = this.http.get<PokemonData>(`${this.baseURL}${pokemonName}`)
 
     return this.pokeData
   }
