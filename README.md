@@ -8,7 +8,7 @@
 </div>
 <br/><br/>
 <p align="justify" > 
-- 'Pokemon Service' é uma aplicação Angular que consome a 'PokéAPI' para buscar dados de Pokémon pelo nome ou pelo id. Usa `HttpClient` para fazer requisição ao servidor que retorna um JSON com nome, tipo de poder e imagem do Pokemon. A URL definida em `environment.pokeApi`, retorna um `Observable<PokemonData>`, enquanto o `CardComponent` assina esse observable e exibe os dados em um Card. O usuário digita nome ou um número na campo de busca para carregar o Pokémon em tempo real — demonstrando, na prática, o uso de serviços, injeção de dependências, consumo de API Rest e data binding.</p>
+'Pokemon Service' é uma aplicação Angular que consome a 'PokéAPI' para buscar dados de Pokémon pelo nome ou id. Usa `HttpClient` na requisição ao servidor que retorna um JSON com nome, tipo e imagem do Pokemon. A URL definida em `environment.pokeApi`, retorna um `Observable<PokemonData>`, enquanto o `CardComponent` assina esse observable e exibe os dados em um Card. O usuário digita o nome ou id no campo de busca, e a aplicação apresenta o Pokémon em tempo real. Demonstra, na prática, o uso de serviços, injeção de dependência, consumo de APIs Rest e data binding no Angular.</p>
 
 </div>
 
